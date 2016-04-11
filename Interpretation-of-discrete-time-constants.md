@@ -30,3 +30,12 @@ The impulse response in continuous time is then given by
 **h(t) = exp(-t/τ<sub>1</sub>) - exp(-t/τ<sub>2</sub>) for t > 0 (and h(t) = 0 for t < 0)**
 
 and it holds that **c(n)(r<sub>1</sub> - r<sub>2</sub>) = h(nΔt)**.
+
+Note that for AR(2) models in continuous time we use the convention 
+
+**h(t) = (1 - exp(-t/τ<sub>rise</sub>))exp(-t/τ<sub>decay</sub>) for t > 0 (and h(t) = 0 for t < 0).**
+
+With this convention τ<sub>decay</sub> and τ<sub>rise</sub> are given by:
+
+**τ<sub>decay</sub> = τ<sub>1</sub>** and **τ<sub>rise</sub> = (τ<sub>1</sub>τ<sub>2</sub>)/(τ<sub>1</sub>-τ<sub>2</sub>)**
+
