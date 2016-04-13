@@ -1,4 +1,4 @@
-The purpose of this page is to explain how to interpret the discrete time constants g that appear in the AR formulation of the indicator dynamics. We assume that the recording occurs with a frame rate f Hz, leading to a time bin width of Δt sec.
+The purpose of this page is to explain how to interpret the discrete time constants g that appear in the AR formulation of the indicator dynamics. We assume that the recording occurs with a frame rate f Hz, leading to a time bin width of Δt sec. c[] denotes the calcium in discrete time, whereas h() denotes it in continuous time, so the n-th timestep in continuous time refers to continuous time n*Δt.
 
 ### Interpretation of AR(1) models
 
