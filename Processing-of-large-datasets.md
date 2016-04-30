@@ -1,6 +1,6 @@
 ## Processing of large datasets
 
-The purpose of this page is to explain how to use the constrained NMF algorithm to process large datasets that create memory issues. The main steps of this process which is implemented in the file [```demo_memmap.m```](https://github.com/epnev/ca_source_extraction/blob/master/utilities/demo_memmap.m) are explained below:
+The purpose of this page is to explain how to use the constrained NMF algorithm to process large datasets that create memory issues. The main steps of this process which is implemented in the file [```demo_memmap.m```](https://github.com/epnev/ca_source_extraction/blob/master/demo_memmap.m) are explained below:
 
 ### Reading the file and saving it in a memory mapped ```.mat``` file
 
