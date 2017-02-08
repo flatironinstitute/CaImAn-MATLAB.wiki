@@ -1,0 +1,1 @@
+Details about the script [```run_pipeline.m```](https://github.com/epnev/ca_source_extraction/blob/master/run_pipeline.m) that demonstrates how to perform the full analysis pipeline (motion correction, source extraction, activity deconvolution).
