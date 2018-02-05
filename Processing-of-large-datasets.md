@@ -32,7 +32,9 @@ The parallel processing of the different patches is performed with the function 
 
 **Merging**: After the processing of all the patches is finished the results are combined and the components are merged using the standard [```merge_components.m```](https://github.com/epnev/ca_source_extraction/blob/master/merge_components.m) function. Note that in this case, merging can be done only using the fast version (chosen by setting ```options.fast_merge = 1```) which is also the default option.
 
-**Classification**: As mentioned above, applying the method on overlapping patches forces the algorithm to (initially) identify a specified number of components in each patch regardless of the number of (active) cells that exist in each patch. This in practice can create a large number of false positive components. To deal with problem we use a few simple classification tests based on the SNR of the extracted components and their [shape](https://github.com/flatironinstitute/CaImAn-MATLAB/wiki/Component-classification-with-a-convolutional-neural-network). 
+### Classification 
+
+As mentioned above, applying the method on overlapping patches forces the algorithm to (initially) identify a specified number of components in each patch regardless of the number of (active) cells that exist in each patch. This in practice can create a large number of false positive components. To deal with problem we use a few simple classification tests based on the SNR of the extracted components and their [shape](https://github.com/flatironinstitute/CaImAn-MATLAB/wiki/Component-classification-with-a-convolutional-neural-network). 
 
 ### Further updating of the components
 
